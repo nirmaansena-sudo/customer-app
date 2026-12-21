@@ -1,0 +1,32 @@
+.nc-shell .actions a,
+.nc-shell .actions button {
+  min-width: 42px;
+  min-height: 44px;
+  justify-content: center;
+}
+.nc-shell .actions a {
+  border-radius: 12px;
+  padding-inline: 8px;
+}
+.nc-shell .actions a:hover,
+.nc-shell .actions button[aria-current="page"] {
+  background: #ffffff16;
+}
+.nc-shell .actions i {
+  top: 0;
+  right: 0;
+}
+.nc-shell .shell.cart {
+  padding-bottom: calc(42px + env(safe-area-inset-bottom));
+}
+@media (max-width: 780px) {
+  .nc-shell .actions span {
+    display: none;
+  }
+}
+@media (max-width: 370px) {
+  .nc-shell .actions button,
+  .nc-shell .actions a {
+    min-width: 38px;
+  }
+}

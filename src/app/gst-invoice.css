@@ -1,0 +1,347 @@
+.gi-print {
+  display: none;
+}
+.gi-open.mini {
+  justify-self: start;
+  min-height: 44px;
+  max-width: 100%;
+  background: #fff;
+}
+.gi-open svg {
+  color: #925609;
+}
+body:has(.gi-modal[open]) {
+  overflow: hidden;
+}
+.gi-modal {
+  width: min(960px, calc(100vw - 30px));
+  max-width: none;
+  max-height: calc(100dvh - 36px);
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  color: #171917;
+  background: white;
+  overscroll-behavior: contain;
+  box-shadow: 0 12px 45px #0a111133;
+}
+.gi-modal::backdrop {
+  background: #14161699;
+}
+.gi-tools {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px 10px 22px;
+  background: #191a18;
+  color: #fff;
+}
+.gi-tools .mini {
+  background: var(--gold);
+  color: #241601;
+  border: 0;
+}
+.gi-tools button:last-child {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+}
+.gi-note {
+  padding: 17px 24px;
+  background: #f6f6f3;
+  color: #53584f;
+  font-size: 0.9rem;
+}
+.gi-sheet {
+  --gi-rule: 1px solid #dadcd6;
+  background: white;
+  color: #171917;
+  padding: clamp(18px, 4vw, 34px);
+  font-family: DM, "Noto Sans Devanagari", system-ui, sans-serif;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.gi-sheet dl,
+.gi-sheet dd {
+  margin: 0;
+}
+.gi-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  text-align: right;
+  padding-bottom: 18px;
+  border-bottom: 2px solid #23261e;
+}
+.gi-head img {
+  display: block;
+  border-radius: 7px;
+  max-width: 30%;
+  height: auto;
+}
+.gi-head h2 {
+  font-family: var(--display);
+  font-size: 1.65em;
+  letter-spacing: -0.03em;
+}
+.gi-meta,
+.gi-parties {
+  display: grid;
+  gap: 18px;
+  padding-block: 18px;
+  grid-template-columns: auto 1.15fr 1fr auto;
+  border-bottom: var(--gi-rule);
+}
+.gi-parties {
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  border: 0;
+  padding-bottom: 25px;
+}
+.gi-parties h3,
+.gi-meta dt,
+.gi-summary footer p {
+  color: #55594f;
+  font-weight: 500;
+  font-size: 0.89em;
+}
+.gi-parties h3 {
+  margin-bottom: 4px;
+}
+.gi-meta dd {
+  font-weight: 650;
+  font-size: 0.94em;
+}
+.gi-parties p {
+  font-size: 0.93em;
+  white-space: pre-line;
+}
+.gi-items {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9em;
+  text-align: right;
+}
+.gi-items th,
+.gi-items td {
+  padding: 12px 7px;
+  vertical-align: top;
+  border-bottom: var(--gi-rule);
+}
+.gi-items th {
+  font-weight: 650;
+}
+.gi-items th:first-child {
+  text-align: left;
+}
+.gi-items tbody th {
+  width: 24%;
+}
+.gi-items tbody th span {
+  color: #55594f;
+  font-weight: 450;
+}
+.gi-items td:nth-child(5) {
+  width: 24%;
+}
+.gi-items span {
+  display: block;
+}
+.gi-items thead th {
+  background: #f6f6f3;
+  border-top: var(--gi-rule);
+  vertical-align: middle;
+}
+.gi-summary {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px;
+  margin-top: 22px;
+}
+.gi-summary dl {
+  width: 47%;
+  max-width: 380px;
+}
+.gi-summary dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 6px;
+}
+.gi-summary dd {
+  text-align: right;
+  font-weight: 600;
+}
+.gi-summary dl > div:last-child {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 2px solid;
+  font-weight: 700;
+  font-size: 1.12em;
+}
+.gi-summary footer {
+  max-width: 47%;
+}
+.gi-summary footer > div {
+  margin-top: 44px;
+  min-width: 165px;
+  border-top: var(--gi-rule);
+  padding-top: 5px;
+}
+@media screen and (max-width: 800px) {
+  .gi-meta {
+    grid-template-columns: 1fr 1fr;
+  }
+  .gi-summary {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .gi-summary dl {
+    width: 100%;
+  }
+  .gi-summary footer {
+    max-width: 100%;
+    text-align: right;
+  }
+  .gi-items,
+  .gi-items tbody,
+  .gi-items tr,
+  .gi-items th:first-child {
+    display: block;
+    width: 100%;
+  }
+  .gi-items thead {
+    display: none;
+  }
+  .gi-items tr {
+    border-top: var(--gi-rule);
+    padding-block: 14px;
+  }
+  .gi-items td,
+  .gi-items th:first-child {
+    padding: 4px 0;
+    border: 0;
+  }
+  .gi-items td,
+  .gi-items td:nth-child(5) {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    width: 100%;
+  }
+  .gi-items td::before {
+    content: attr(data-label);
+    text-align: left;
+    color: #55594f;
+  }
+  .gi-items tbody th span {
+    display: inline-block;
+    margin-right: 12px;
+  }
+  .gi-items tbody th b {
+    display: block;
+  }
+  .gi-items td:last-child {
+    font-size: 1.08em;
+  }
+  .gi-items {
+    border-bottom: var(--gi-rule);
+  }
+}
+@media screen and (max-width: 520px) {
+  .gi-modal {
+    width: 100%;
+    max-height: 100dvh;
+    border-radius: 0;
+  }
+  .gi-tools {
+    padding-inline: 16px 10px;
+  }
+  .gi-parties {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .gi-head h2 {
+    font-size: 1.35em;
+  }
+  .gi-head img {
+    width: 64px;
+  }
+  .gi-note {
+    padding: 16px;
+  }
+  .gi-items td::before {
+    max-width: 38%;
+  }
+}
+@page nsInvoice {
+  size: A4;
+  margin: 12mm;
+}
+@media print {
+  html:has(.gi-print),
+  body:has(> .gi-print) {
+    overflow: visible !important;
+    height: auto !important;
+    background: white !important;
+  }
+  body:has(> .gi-print) > :not(.gi-print),
+  .gi-modal::backdrop {
+    display: none !important;
+  }
+  .gi-print {
+    display: block;
+    page: nsInvoice;
+  }
+  .gi-print .gi-sheet {
+    padding: 0;
+    font-size: 10.5pt;
+    color: #000;
+  }
+  .gi-head,
+  .gi-parties,
+  .gi-meta,
+  .gi-items tr,
+  .gi-summary {
+    break-inside: avoid;
+  }
+  .gi-head img {
+    width: 60px;
+  }
+  .gi-head,
+  .gi-meta,
+  .gi-parties {
+    padding-block: 10px;
+  }
+  .gi-items {
+    table-layout: fixed;
+    font-size: 9pt;
+  }
+  .gi-items th,
+  .gi-items td {
+    padding: 7px 4px;
+  }
+  .gi-items thead th:first-child {
+    width: 22%;
+  }
+  .gi-items thead th:nth-child(2) {
+    width: 10%;
+  }
+  .gi-items thead th:nth-child(5) {
+    width: 23%;
+  }
+  .gi-items thead {
+    display: table-header-group;
+  }
+  .gi-summary {
+    margin-top: 16px;
+  }
+}

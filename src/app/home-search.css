@@ -1,0 +1,213 @@
+.ns-shop.find-home {
+  margin-top: 19px;
+  padding-bottom: 0;
+}
+.find-box,
+.find-line,
+.find-listening {
+  display: flex;
+  align-items: center;
+}
+.find-box {
+  width: 100%;
+  min-width: 0;
+  padding: 5px;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid #deded6;
+  box-shadow: 0 3px 10px #17191406;
+  gap: 2px;
+}
+.find-box:focus-within {
+  border-color: #bf8a41;
+  box-shadow: 0 0 0 3px #d29a4924;
+}
+.find-box input[type="search"] {
+  flex: 1;
+  min-width: 0;
+  width: 0;
+  height: 44px;
+  box-shadow: none;
+  outline: 0;
+  border: none;
+  color: var(--ink);
+  background: transparent;
+  padding: 0 0.28rem 0 0;
+  font-size: 1rem;
+}
+.find-box input::placeholder {
+  color: #70736e;
+  opacity: 1;
+}
+.find-box input::-webkit-search-cancel-button {
+  appearance: none;
+}
+.ns-shop.find-home button.find-action {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+}
+.ns-shop.find-home button.find-start {
+  color: #62635a;
+  width: 39px;
+}
+.ns-shop.find-home button.find-clear {
+  width: 34px;
+  color: #6b6b62;
+}
+.ns-shop.find-home button.find-camera {
+  background: #ffedcf;
+  color: #72450d;
+}
+.ns-shop.find-home button.find-mic[aria-pressed="true"] {
+  background: #ffebe7;
+  color: #9b3024;
+}
+.ns-shop.find-home button.find-action:hover {
+  background: #f3f3ee;
+}
+.ns-shop.find-home button.find-camera:hover {
+  background: #ffdfa8;
+}
+.find-line {
+  justify-content: space-between;
+  gap: 10px;
+}
+.ns-shop .find-help,
+.find-listening {
+  gap: 10px;
+  font-size: 0.94rem;
+  padding: 10px 4px 0;
+  color: #704712;
+}
+.find-listening span {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #b23927;
+  margin-left: 6px;
+  box-shadow: 0 0 0 4px #f6ded8;
+}
+.find-sheet {
+  padding: 0;
+  border: 0;
+  border-radius: 22px;
+  background: #fff;
+  color: var(--ink);
+  width: min(420px, 92vw);
+  max-height: 92dvh;
+  box-shadow: 0 16px 42px #1515121f;
+}
+.find-sheet::backdrop {
+  background: #17181494;
+}
+.find-sheet > div {
+  padding: 20px;
+  display: grid;
+  gap: 13px;
+}
+.find-sheet .find-line {
+  margin: -6px -6px -8px 0;
+}
+.find-sheet p {
+  font-size: 0.96rem;
+}
+.find-sheet small {
+  color: var(--muted);
+  text-align: center;
+}
+.find-sheet video {
+  width: 100%;
+  max-height: 36dvh;
+  border-radius: 12px;
+  background: #20221f;
+}
+.find-home .s-render {
+  margin: 12px 0 0;
+}
+.find-home .s-photo {
+  grid-template-columns: minmax(90px, 28%) 1fr;
+  gap: 12px;
+  padding: 10px;
+}
+.find-home .s-photo img {
+  max-height: 136px;
+  border-radius: 9px;
+}
+.find-home .s-photo .s-side {
+  padding: 0;
+  gap: 6px;
+}
+.find-home .s-photo h2 {
+  font-size: 1rem;
+}
+.find-home .s-photo p,
+.find-home .s-photo button.s-link {
+  font-size: 0.89rem;
+}
+.find-home .s-photo .s-flex {
+  justify-content: flex-start;
+  gap: 6px 14px;
+}
+.find-home .s-caption {
+  padding: 14px 2px 10px;
+}
+.find-home .s-grid:empty {
+  display: none;
+}
+@media (max-width: 600px) {
+  .ns-shop.find-home {
+    margin-top: 15px;
+  }
+  .find-box {
+    border-radius: 16px;
+    padding: 4px;
+    gap: 0;
+  }
+  .ns-shop.find-home button.find-start {
+    width: 36px;
+  }
+  .ns-shop.find-home button.find-camera {
+    border-radius: 12px;
+  }
+  .find-sheet {
+    margin: auto auto 0;
+    border-radius: 24px 24px 0 0;
+    max-width: 100vw;
+    width: 100vw;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+/* A single result has enough space for its photo and name side by side. */
+.find-home .s-grid > article:only-child {
+  grid-column: 1/-1;
+  width: min(100%, 560px);
+}
+.find-home .s-grid > article:only-child button.s-card {
+  display: grid;
+  grid-template-columns: minmax(90px, 32%) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  padding: 12px 0 12px 12px;
+}
+.find-home .s-grid > article:only-child .s-card img {
+  grid-row: 1/3;
+  height: 100%;
+  border-radius: 10px;
+  max-height: 115px;
+}
+.find-home .s-grid > article:only-child .s-kicker {
+  margin-top: 4px;
+}
+.find-home .s-grid > article:only-child .s-bottom {
+  flex-direction: row;
+  align-items: center;
+}
+.find-home .s-grid > article:only-child .s-bottom > :is(.s-qty, button.s-add) {
+  width: auto;
+  min-width: 110px;
+  justify-content: center;
+}

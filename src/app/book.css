@@ -1,0 +1,318 @@
+.ns-book {
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 740px;
+  width: 100%;
+  margin-inline: auto;
+  line-height: 1.48;
+  text-align: left;
+  padding-bottom: 18px;
+}
+.ns-book h1 {
+  font-size: clamp(1.38rem, 3vw, 1.85rem);
+  letter-spacing: -0.025em;
+  line-height: 1.22;
+  font-weight: 700;
+  margin: 0;
+}
+.ns-book small {
+  font-size: 0.875rem;
+  color: var(--muted);
+  font-weight: 400;
+  display: block;
+  line-height: 1.45;
+}
+.ns-book .nb-row,
+.ns-book .nb-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ns-book svg {
+  flex-shrink: 0;
+}
+.ns-book .nb-row {
+  justify-content: space-between;
+}
+.ns-book .nb-primary {
+  border-radius: 20px;
+  color: #fff;
+  background: #20221e;
+  padding: clamp(18px, 3vw, 26px);
+  display: flex;
+  align-items: stretch;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+  font-size: 1rem;
+  border: 0;
+  line-height: 1.45;
+  transition: background 0.17s;
+}
+.ns-book .nb-primary strong {
+  font-size: clamp(1.55rem, 4vw, 2rem);
+  font-weight: 650;
+  line-height: 1.27;
+  letter-spacing: -0.03em;
+}
+.ns-book .nb-primary .nb-row {
+  color: #ffbf62;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.ns-book .nb-primary > span:not(.nb-row) {
+  color: #e1e1d9;
+  font-size: 0.94rem;
+}
+.ns-book button.nb-primary:hover {
+  background: #30332b;
+}
+.ns-book .nb-menu {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.ns-book .nb-icon {
+  border-radius: 14px;
+  width: 42px;
+  height: 42px;
+  background: #fff0d6;
+  display: grid;
+  place-items: center;
+  color: #844a00;
+  flex-shrink: 0;
+}
+.ns-book .nb-tile {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  display: flex;
+  align-items: flex-start;
+  text-align: left;
+  gap: 13px;
+  font-size: 1rem;
+  line-height: 1.32;
+  padding: 18px;
+  color: inherit;
+  transition: border-color 0.16s;
+}
+.ns-book .nb-tile:hover {
+  border-color: #a7722e;
+}
+.ns-book .nb-tile small {
+  margin-top: 4px;
+}
+.ns-book .nb-info {
+  background: #fff6e7;
+  border: 1px solid #f5deb4;
+  border-radius: 18px;
+  padding: 18px;
+  display: grid;
+  gap: 12px;
+  font-size: 0.9375rem;
+}
+.ns-book .nb-info svg {
+  color: #8b5210;
+}
+.ns-book .nb-info strong {
+  font-size: 1.1rem;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.ns-book .nb-info p,
+.ns-book .nb-info small {
+  margin: 0;
+  color: #68563e;
+  font-size: 0.875rem;
+}
+.ns-book .nb-info .nb-rule {
+  border-top: 1px solid #ecd5af;
+  padding-top: 11px;
+}
+.ns-book .nb-info .nb-line {
+  align-items: flex-start;
+}
+.ns-book .nb-info .nb-line svg {
+  margin-top: 2px;
+}
+.ns-book .nb-info.nb-row {
+  display: flex;
+}
+.ns-book .nb-form,
+.ns-book .nb-breakdown {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding: clamp(15px, 3vw, 24px);
+  gap: 17px;
+}
+.ns-book .nb-form .field,
+.ns-book .nb-form legend {
+  gap: 7px;
+  min-width: 0;
+  font-size: 0.93rem;
+  font-weight: 600;
+  margin: 0;
+}
+.ns-book .field {
+  display: flex;
+  flex-direction: column;
+}
+.ns-book .nb-form .field :is(input, select, textarea) {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  font-size: 1rem;
+  font-weight: 400;
+  min-height: 46px;
+  background-color: white;
+  border: 1px solid #d7d8d2;
+  border-radius: 12px;
+  color: var(--ink);
+  padding: 10px 12px;
+  line-height: 1.35;
+  box-sizing: border-box;
+}
+.ns-book .nb-form .field select {
+  padding-right: 35px;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg fill='none' stroke='%23434a43' viewBox='0 0 16 16' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3 6l5 5 5-5' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-position: right 13px center;
+  background-repeat: no-repeat;
+  background-size: 16px;
+}
+.ns-book .nb-form textarea {
+  resize: vertical;
+}
+.ns-book .nb-pair {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ns-book .nb-link {
+  background: none;
+  border: 0;
+  padding: 4px 0;
+  color: #875000;
+  font-weight: 600;
+  width: fit-content;
+  font-size: 0.91rem;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.ns-book .nb-form .nb-link {
+  margin-top: -13px;
+}
+.ns-book fieldset {
+  min-width: 0;
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+.ns-book fieldset legend {
+  padding: 0 0 9px;
+}
+.ns-book .nb-slots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+.ns-book .nb-slots label {
+  position: relative;
+  cursor: pointer;
+}
+.ns-book .nb-slots input {
+  opacity: 0;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+.ns-book .nb-slots span {
+  display: block;
+  text-align: center;
+  border: 1px solid var(--line);
+  padding: 10px 2px;
+  font-size: 0.95rem;
+  border-radius: 10px;
+  font-variant-numeric: tabular-nums;
+}
+.ns-book .nb-slots input:checked + span,
+.ns-book .nb-mode button[aria-pressed="true"] {
+  color: white;
+  background: #20221e;
+  border-color: #20221e;
+}
+.ns-book .nb-slots input:focus-visible + span,
+.ns-book :focus-visible {
+  outline: 2px solid #b26801;
+  outline-offset: 2px;
+}
+.ns-book .nb-error {
+  color: #a4311f;
+  margin: 0;
+  font-size: 0.94rem;
+}
+.ns-book .nb-mode {
+  padding: 4px;
+  display: flex;
+  gap: 3px;
+  background: #f2f2ed;
+  border-radius: 15px;
+}
+.ns-book .nb-mode button {
+  padding: 10px 3px;
+  flex: 1;
+  border: 0;
+  background: none;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #434841;
+}
+.ns-book .nb-breakdown {
+  gap: 0;
+  font-size: 0.935rem;
+}
+.ns-book .nb-breakdown > b {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+.ns-book .nb-breakdown label {
+  padding-block: 11px;
+  border-top: 1px solid var(--line);
+}
+.ns-book .nb-breakdown label span {
+  flex: 1;
+}
+.ns-book .nb-breakdown label input {
+  width: 19px;
+  height: 19px;
+  accent-color: #24271f;
+  cursor: pointer;
+}
+.ns-book .nb-breakdown label:has(input:not(:checked)) {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+@media (max-width: 540px) {
+  .ns-book .nb-menu {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .ns-book .nb-tile {
+    padding: 14px;
+    align-items: center;
+  }
+  .ns-book .nb-info {
+    padding: 15px;
+  }
+  .ns-book .nb-tile small {
+    margin-top: 2px;
+  }
+}

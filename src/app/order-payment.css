@@ -1,0 +1,54 @@
+.ns-projects .pr-order-bill summary {
+  cursor: pointer;
+  font-size: 0.93rem;
+  font-weight: 600;
+  color: #75501a;
+}
+.ns-projects .pr-order-bill details p {
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  font-size: 0.88rem;
+}
+.ns-projects .pr-order-bill dl {
+  display: grid;
+  gap: 9px;
+  font-size: 0.96rem;
+}
+.ns-projects .pr-order-bill dl > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.ns-projects .pr-order-bill dd {
+  text-align: end;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.ns-projects .pr-order-bill .pr-green {
+  background: none;
+  color: #256446;
+}
+.ns-projects .pr-order-due {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  font-weight: 700;
+}
+.ns-projects .pr-order-due dd {
+  font-size: clamp(1.12rem, 4vw, 1.45rem);
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+.ns-projects .pr-freight-note {
+  display: flex;
+  gap: 10px;
+  padding: 14px;
+  background: #fff4df;
+  color: #644314;
+  border-radius: 12px;
+  font-size: 0.9rem;
+}
+.ns-projects .pr-order-bill .pr-form {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
